@@ -1,5 +1,4 @@
-  ✿♡{SIGN MY ATA}♡✿
-nicolicious.atabook.org
+           ✿♡{SIGN MY ATA}♡✿
 
 I ♡ MY FRIENDS SM!!
 ![Image alt](https://github.com/HamiltonMyLove/Mark-s-fart-buddies/blob/2a5165aa43edc1e144c1a60049b67ba8a8ff7cfe/Screenshot_20260711-201624.png)
